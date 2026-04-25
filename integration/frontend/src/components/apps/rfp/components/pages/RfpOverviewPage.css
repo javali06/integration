@@ -1,0 +1,233 @@
+/* RfpOverviewPage.css — all classes prefixed rfp-ov__ */
+
+.rfp-ov {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 48px 32px;
+}
+
+/* Hero */
+.rfp-ov__hero { margin-bottom: 48px; }
+.rfp-ov__hero-h1 {
+  font-family: var(--rfp-font-syne);
+  font-size: 3.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: var(--rfp-text-primary);
+}
+.rfp-ov__hero-sub {
+  font-size: 1.1rem;
+  color: var(--rfp-text-secondary);
+  margin-top: 8px;
+}
+
+/* KPI Grid */
+.rfp-ov__kpis {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.rfp-ov__kpi-card {
+  background: var(--rfp-white);
+  border: 1px solid var(--rfp-border);
+  border-radius: var(--rfp-r-md);
+  padding: 24px;
+  box-shadow: var(--rfp-shadow-sm);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+  cursor: default;
+}
+.rfp-ov__kpi-card:hover {
+  box-shadow: var(--rfp-shadow-md);
+  transform: translateY(-2px);
+}
+
+.rfp-ov__kpi-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.rfp-ov__kpi-change {
+  font-size: 0.72rem;
+  color: var(--rfp-text-tertiary);
+}
+
+.rfp-ov__kpi-value {
+  font-family: var(--rfp-font-syne);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--rfp-text-primary);
+  margin-bottom: 4px;
+  line-height: 1;
+}
+
+.rfp-ov__kpi-label {
+  font-size: 0.8rem;
+  color: var(--rfp-text-secondary);
+}
+
+/* CTAs */
+.rfp-ov__ctas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.rfp-ov__cta {
+  border-radius: var(--rfp-r-xl);
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 240px;
+  gap: 24px;
+}
+
+.rfp-ov__cta--dark {
+  background: linear-gradient(135deg, #0a0a0a 0%, #2d2d2d 100%);
+  color: white;
+}
+.rfp-ov__cta--dark .rfp-ov__cta-sub { color: rgba(255,255,255,0.6); }
+
+.rfp-ov__cta--amber {
+  background: #fffbeb;
+  border: 2px solid #fcd34d;
+}
+
+.rfp-ov__cta-title {
+  font-family: var(--rfp-font-syne);
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: inherit;
+}
+.rfp-ov__cta--dark .rfp-ov__cta-title { color: white; }
+
+.rfp-ov__cta-sub { font-size: 0.85rem; line-height: 1.5; }
+
+.rfp-ov__cta-icon-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.rfp-ov__cta-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 14px 20px;
+  border-radius: var(--rfp-r-md);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: all 0.15s ease;
+  font-family: var(--rfp-font-body);
+}
+.rfp-ov__cta-btn--light { background: white; color: var(--rfp-text-primary); }
+.rfp-ov__cta-btn--light:hover { background: rgba(255,255,255,0.85); }
+.rfp-ov__cta-btn--amber { background: #d97706; color: white; }
+.rfp-ov__cta-btn--amber:hover { background: #b45309; }
+
+/* Activity */
+.rfp-ov__activity {
+  padding: 32px;
+  background: var(--rfp-white);
+  border: 1px solid var(--rfp-border);
+  border-radius: var(--rfp-r-lg);
+  box-shadow: var(--rfp-shadow-sm);
+}
+
+.rfp-ov__activity-title {
+  font-family: var(--rfp-font-syne);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: var(--rfp-text-primary);
+}
+
+.rfp-ov__activity-list { display: flex; flex-direction: column; gap: 12px; }
+
+.rfp-ov__activity-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  border: 1px solid var(--rfp-border);
+  border-radius: var(--rfp-r-md);
+  transition: background 0.15s ease;
+}
+.rfp-ov__activity-row:hover { background: var(--rfp-surface); }
+
+.rfp-ov__activity-name {
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 2px;
+  color: var(--rfp-text-primary);
+}
+
+.rfp-ov__activity-time {
+  font-size: 0.75rem;
+  color: var(--rfp-text-tertiary);
+}
+
+.rfp-ov__activity-meta {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.rfp-ov__activity-conf { text-align: right; }
+.rfp-ov__activity-conf-label {
+  font-size: 0.7rem;
+  color: var(--rfp-text-tertiary);
+  margin-bottom: 2px;
+}
+.rfp-ov__activity-conf-val {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--rfp-text-primary);
+}
+
+/* Charts row */
+.rfp-ov__charts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.rfp-ov__chart-card {
+  background: var(--rfp-white);
+  border: 1px solid var(--rfp-border);
+  border-radius: var(--rfp-r-lg);
+  box-shadow: var(--rfp-shadow-sm);
+  padding: 24px;
+}
+
+.rfp-ov__chart-title {
+  font-family: var(--rfp-font-syne);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--rfp-text-primary);
+  margin-bottom: 4px;
+}
+
+.rfp-ov__chart-sub {
+  font-size: 0.75rem;
+  color: var(--rfp-text-tertiary);
+  margin-bottom: 16px;
+}
+
+@media (max-width: 900px) {
+  .rfp-ov__kpis { grid-template-columns: 1fr 1fr; }
+  .rfp-ov__ctas { grid-template-columns: 1fr; }
+  .rfp-ov__charts { grid-template-columns: 1fr; }
+}

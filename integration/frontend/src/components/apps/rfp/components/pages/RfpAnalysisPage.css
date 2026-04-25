@@ -1,0 +1,315 @@
+/* RfpAnalysisPage.css — all classes prefixed rfp-ana__ */
+
+.rfp-ana {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 48px 32px;
+}
+
+.rfp-ana__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 32px;
+  gap: 16px;
+}
+
+.rfp-ana__title {
+  font-family: var(--rfp-font-syne);
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--rfp-text-primary);
+}
+
+.rfp-ana__sub {
+  font-size: 0.9rem;
+  color: var(--rfp-text-secondary);
+  margin-top: 4px;
+}
+
+.rfp-ana__header-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Capability chart card */
+.rfp-ana__chart-card {
+  background: var(--rfp-white);
+  border: 1px solid var(--rfp-border);
+  border-radius: var(--rfp-r-lg);
+  box-shadow: var(--rfp-shadow-sm);
+  padding: 28px;
+  margin-bottom: 28px;
+}
+
+.rfp-ana__chart-title {
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+  color: var(--rfp-text-primary);
+}
+
+.rfp-ana__bars { display: flex; flex-direction: column; gap: 14px; }
+
+.rfp-ana__bar-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.rfp-ana__bar-label {
+  width: 90px;
+  font-size: 0.8rem;
+  color: var(--rfp-text-secondary);
+  flex-shrink: 0;
+}
+
+.rfp-ana__bar-track {
+  flex: 1;
+  height: 8px;
+  background: var(--rfp-surface);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.rfp-ana__bar-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.8s ease;
+}
+
+.rfp-ana__bar-val {
+  width: 40px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--rfp-text-primary);
+  text-align: right;
+  flex-shrink: 0;
+}
+
+/* List */
+.rfp-ana__list { display: flex; flex-direction: column; gap: 12px; }
+
+/* Card */
+.rfp-ana__card {
+  background: var(--rfp-white);
+  border: 1px solid var(--rfp-border);
+  border-radius: var(--rfp-r-lg);
+  box-shadow: var(--rfp-shadow-sm);
+  overflow: hidden;
+  transition: box-shadow 0.2s ease;
+}
+.rfp-ana__card.expanded { box-shadow: var(--rfp-shadow-md); }
+
+.rfp-ana__card-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  gap: 16px;
+  transition: background 0.15s;
+}
+.rfp-ana__card-header:hover { background: var(--rfp-surface); }
+
+.rfp-ana__card-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex: 1;
+}
+
+.rfp-ana__card-score {
+  position: relative;
+  width: 72px;
+  height: 72px;
+  flex-shrink: 0;
+}
+
+.rfp-ana__score-num {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.rfp-ana__card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--rfp-text-primary);
+}
+
+.rfp-ana__card-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.rfp-ana__card-tasks {
+  font-size: 0.78rem;
+  color: var(--rfp-text-tertiary);
+}
+
+.rfp-ana__card-chevron {
+  color: var(--rfp-text-tertiary);
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+.rfp-ana__card-chevron.open { transform: rotate(180deg); }
+
+/* Body */
+.rfp-ana__card-body {
+  padding: 0 24px 24px;
+  border-top: 1px solid var(--rfp-border);
+}
+
+.rfp-ana__card-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-top: 24px;
+}
+
+.rfp-ana__section-title {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--rfp-text-tertiary);
+  margin-bottom: 14px;
+}
+
+/* Skills */
+.rfp-ana__skill-list { display: flex; flex-direction: column; gap: 10px; }
+
+.rfp-ana__skill-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.rfp-ana__skill-name {
+  width: 130px;
+  font-size: 0.8rem;
+  flex-shrink: 0;
+  color: var(--rfp-text-primary);
+}
+
+.rfp-ana__skill-bar {
+  flex: 1;
+  height: 6px;
+  background: var(--rfp-surface);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.rfp-ana__skill-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.6s ease;
+}
+
+.rfp-ana__skill-val {
+  font-size: 0.78rem;
+  font-weight: 600;
+  width: 36px;
+  text-align: right;
+  color: var(--rfp-text-primary);
+}
+
+/* Risks */
+.rfp-ana__risks { display: flex; flex-direction: column; gap: 10px; }
+
+.rfp-ana__risk {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: var(--rfp-r-sm);
+  font-size: 0.8rem;
+}
+.rfp-ana__risk--success { background: var(--rfp-green-pale); }
+.rfp-ana__risk--warning { background: var(--rfp-amber-pale); }
+.rfp-ana__risk--danger  { background: var(--rfp-red-light);  }
+
+.rfp-ana__risk-icon {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.rfp-ana__risk--success .rfp-ana__risk-icon { background: var(--rfp-green); color: white; }
+.rfp-ana__risk--warning .rfp-ana__risk-icon { background: var(--rfp-amber); color: white; }
+.rfp-ana__risk--danger  .rfp-ana__risk-icon { background: var(--rfp-red);   color: white; }
+
+.rfp-ana__risk-level { font-weight: 600; margin-bottom: 2px; color: var(--rfp-text-primary); }
+.rfp-ana__risk-desc  { opacity: 0.8; color: var(--rfp-text-secondary); }
+
+/* Tasks */
+.rfp-ana__tasks {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rfp-ana__task-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.83rem;
+  color: var(--rfp-text-primary);
+}
+
+.rfp-ana__task-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--rfp-navy);
+  flex-shrink: 0;
+}
+
+/* Certs */
+.rfp-ana__certs { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.rfp-ana__loading {
+  text-align: center;
+  padding: 48px;
+  color: var(--rfp-text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 900px) {
+  .rfp-ana { padding: 32px 18px; }
+  .rfp-ana__header { flex-direction: column; align-items: stretch; }
+  .rfp-ana__header-actions { width: 100%; }
+  .rfp-ana__card-grid { grid-template-columns: 1fr; gap: 20px; }
+}
+
+@media (max-width: 560px) {
+  .rfp-ana__card-header { padding: 16px; }
+  .rfp-ana__card-left { align-items: flex-start; flex-direction: column; gap: 12px; }
+  .rfp-ana__card-body { padding: 0 16px 16px; }
+  .rfp-ana__skill-row { gap: 8px; }
+  .rfp-ana__skill-name { width: 95px; font-size: 0.75rem; }
+}

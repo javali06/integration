@@ -1,0 +1,95 @@
+/* RfpHeader.css — isolated header styles */
+
+.rfp-hdr {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--rfp-white);
+  border-bottom: 1px solid var(--rfp-border);
+  box-shadow: var(--rfp-shadow-sm);
+  flex-shrink: 0;
+}
+
+.rfp-hdr__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 32px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Brand */
+.rfp-hdr__brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.rfp-hdr__brand-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: var(--rfp-navy);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.rfp-hdr__brand-name {
+  font-family: var(--rfp-font-syne);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--rfp-text-primary);
+  line-height: 1.2;
+}
+
+.rfp-hdr__brand-sub {
+  font-size: 0.7rem;
+  color: var(--rfp-text-tertiary);
+  line-height: 1;
+}
+
+/* Right side */
+.rfp-hdr__right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Status pill */
+.rfp-hdr__status {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  border: 1px solid var(--rfp-border);
+  background: var(--rfp-surface);
+}
+
+.rfp-hdr__status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.rfp-hdr__status--online  .rfp-hdr__status-dot { background: var(--rfp-green); box-shadow: 0 0 0 2px var(--rfp-green-pale); }
+.rfp-hdr__status--offline .rfp-hdr__status-dot { background: var(--rfp-red);   box-shadow: 0 0 0 2px var(--rfp-red-light); }
+.rfp-hdr__status--checking .rfp-hdr__status-dot { background: var(--rfp-amber); animation: rfp-hdr-pulse 1.2s infinite; }
+
+.rfp-hdr__status--online  .rfp-hdr__status-label { color: var(--rfp-green-text); }
+.rfp-hdr__status--offline .rfp-hdr__status-label { color: var(--rfp-red-text); }
+.rfp-hdr__status--checking .rfp-hdr__status-label { color: var(--rfp-amber-text); }
+
+@keyframes rfp-hdr-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}

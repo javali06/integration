@@ -1,0 +1,112 @@
+/* RfpPipelineNav.css — pipeline stage stepper, fully prefixed */
+
+.rfp-pnav {
+  background: var(--rfp-white);
+  border-bottom: 1px solid var(--rfp-border);
+  padding: 24px 0 36px;
+  flex-shrink: 0;
+}
+
+.rfp-pnav__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.rfp-pnav__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.rfp-pnav__title {
+  font-family: var(--rfp-font-syne);
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--rfp-text-primary);
+}
+
+.rfp-pnav__sub {
+  font-size: 0.8rem;
+  color: var(--rfp-text-tertiary);
+  margin-top: 2px;
+}
+
+/* Stages */
+.rfp-pnav__stages {
+  display: flex;
+  align-items: center;
+}
+
+.rfp-pnav__stage-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.rfp-pnav__circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+  transition: all 0.25s ease;
+  background: var(--rfp-surface);
+  color: var(--rfp-text-tertiary);
+}
+
+.rfp-pnav__circle.active {
+  background: var(--rfp-navy);
+  color: white;
+  transform: scale(1.1);
+  box-shadow: 0 0 0 4px rgba(15, 22, 41, 0.1);
+}
+
+.rfp-pnav__circle.completed {
+  background: var(--rfp-green);
+  color: white;
+}
+
+.rfp-pnav__label {
+  margin-top: 10px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--rfp-text-tertiary);
+  white-space: nowrap;
+  position: absolute;
+  top: 44px;
+}
+
+.rfp-pnav__label.active {
+  color: var(--rfp-text-primary);
+  font-weight: 600;
+}
+
+/* Connector */
+.rfp-pnav__connector {
+  flex: 1;
+  height: 2px;
+  background: var(--rfp-border);
+  margin: 0 16px;
+  position: relative;
+  margin-bottom: 10px;
+}
+
+.rfp-pnav__connector-fill {
+  position: absolute;
+  inset: 0;
+  background: var(--rfp-green);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
